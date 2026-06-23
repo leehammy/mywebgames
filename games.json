@@ -1,1 +1,38 @@
+[
+  {
+    "name": "Sudoku",
+    "img": "https://hamdoku.vercel.app/IMG_7319.png",
+    "url": "https://hamdoku.vercel.app"
+  },
+  {
+    "name": "Scrambled",
+    "img": "https://scrambled-eight.vercel.app/IMG_7187.png",
+    "url": "https://scrambled-eight.vercel.app"
+  },
+  {
+    "name": "Jackpot",
+    "img": "https://jackpot-rho.vercel.app/IMG_7357.jpeg",
+    "url": "https://jackpot-rho.vercel.app"
+  },
+  {
+    "name": "Minesweeper",
+    "img": "https://hamsweeper.vercel.app/IMG_7364.png",
+    "url": "https://hamsweeper.vercel.app"
+  },
+  {
+    "name": "Ham Dots",
+    "img": "https://hamdots.vercel.app/IMG_7415.jpeg",
+    "url": "https://hamdots.vercel.app"
+  },
+  {
+    "name": "Hang Jack",
+    "img": "https://hangjack.vercel.app/52B5E993-8CB2-4AF2-B147-6713E3399C2E.png",
+    "url": "https://hangjack.vercel.app"
+  },
+  {
+    "name": "Word Bloom",
+    "img": "https://wordbloom-kvyh.vercel.app/IMG_7204.png",
+    "url": "https://wordbloom-kvyh.vercel.app"
+  }
+]
 
