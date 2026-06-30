@@ -1,13 +1,23 @@
 [
   {
-    "name": "Sudoku",
-    "img": "https://leehammy.github.io/mywebgames/IMG_7319.png",
-    "url": "https://hamdoku.vercel.app"
-  },
-  {
     "name": "Scrambled",
     "img": "https://leehammy.github.io/mywebgames/IMG_7187.png",
     "url": "https://scrambled-eight.vercel.app"
+  },
+  {
+    "name": "Ham Hole",
+    "img": "https://leehammy.github.io/mywebgames/IMG_7545.png",
+    "url": "https://hamole-neon.vercel.app"
+  },
+  {
+    "name": "Ham Dungeon",
+    "img": "https://leehammy.github.io/mywebgames/IMG_7565.png",
+    "url": "https://hamdungeon.vercel.app"
+  },
+  {
+    "name": "Sudoku",
+    "img": "https://leehammy.github.io/mywebgames/IMG_7319.png",
+    "url": "https://hamdoku.vercel.app"
   },
   {
     "name": "Jackpot",
